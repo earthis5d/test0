@@ -1,0 +1,5 @@
+{
+  "name": "PawAdopt",
+  "description": "A pet adoption platform connecting shelters with potential adopters. Features pet listings, search, filters, and a shelter management dashboard.",
+  "requestFramePermissions": []
+}
